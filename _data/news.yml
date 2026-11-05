@@ -2,9 +2,13 @@ list:
 - date: 2023 - present
   description: "PhD at [CISPA](https://www.cispa.de/en) Helmholtz Center for Information Security in Saarbrücken, Germany, under the supervision of [Dr. Rebekka Burkholz](https://scholar.google.com/citations?user=vkWBb2wAAAAJ) at the [Relational ML Lab](https://relationalml.github.io), and enrolled at Universität des Saarlandes."
   details:
+  - date: December 2026
+    type: [publication]
+    description: "One co-authored paper on memorization at NeurIPS'26, and one first-author paper on regularization at the UniReps workshop."
+    new: true
   - date: September 2026
     type: [award,leisure]
-    description: "I have been selected to attend the 13th Heidelberg Laureate Forum ([HLF](https://www.heidelberg-laureate-forum.org/forum/13th-hlf-2026.html)) as a young researcher for a second time. I also participated in their art exhibition [ISAP](https://demian-goos.de/isap-2026-13th-hlf/artworks/celia-rubio-madrigal/)."
+    description: "I have been selected to attend the 13th Heidelberg Laureate Forum ([HLF](https://www.heidelberg-laureate-forum.org/forum/13th-hlf-2026.html)) as a young researcher for a second time. I also participated in their science-art exhibition [ISAP](https://demian-goos.de/isap-2026-13th-hlf/artworks/celia-rubio-madrigal/)."
     new: true
     future: true
     event_name: hlf26
@@ -28,9 +32,8 @@ list:
     event_name: gsp26
   - date: April 2026
     type: [publication]
-    description: "Three co-authored papers at ICLR'26 [[a](/research#bib-when-shift-happens) [b](/research#bib-predictive-sufficiency) [c](/research#bib-ham-hyperbolic-step)]. I was also selected among the Top 200 Reviewers (1%)."
+    description: "Three co-authored papers on confounding and optimization at ICLR'26 [[a](/research#bib-when-shift-happens) [b](/research#bib-predictive-sufficiency) [c](/research#bib-ham-hyperbolic-step)]. I was also selected among the Top 200 Reviewers (1%)."
     new: true
-    event_name: iclr26
   - date: March 2026
     type: [event]
     description: "Three Recent Spotlight posters at the Conference on Parsimony and Learning ([CPAL](https://cpal.cc/2026/spotlight_track/))."
