@@ -2,6 +2,10 @@ list:
 - date: 2023 - present
   description: "PhD at [CISPA](https://www.cispa.de/en) Helmholtz Center for Information Security in Saarbrücken, Germany, under the supervision of [Dr. Rebekka Burkholz](https://scholar.google.com/citations?user=vkWBb2wAAAAJ) at the [Relational ML Lab](https://relationalml.github.io), and enrolled at Universität des Saarlandes."
   details:
+  - date: April 2027
+    type: [publication]
+    description: "First-author paper at ICLR'27: [*Mechanisms of Depth: Regularization and Low-Rank Communication in Deep GNNs*](https://openreview.net/forum?id=Ma4fnHVnsT)."
+    new: true
   - date: December 2026
     type: [publication]
     description: "One co-authored paper on memorization at NeurIPS'26, and one first-author paper on regularization at the UniReps workshop."

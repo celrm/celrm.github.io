@@ -1,12 +1,13 @@
 list:
-- title: "Regularization Shapes the Limits of Deep GNNs"
+- title: "Mechanisms of Depth: Regularization and Low-Rank Communication in Deep GNNs"
   author_array: [Celia Rubio-Madrigal, Rebekka Burkholz]
   type: article
-  journal: "4th Workshop on Unifying Representations in Neural Models (UniReps)"
-  year: 2026
-  url: https://openreview.net/forum?id=ZLc24vshJ7
+  journal: "The Fifteenth International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: https://openreview.net/forum?id=Ma4fnHVnsT
   img: regularization-gnns.png
-  abstract: "Depth degradation in graph neural networks (GNNs) can reflect optimization failure, poor generalization, or representation collapse. Distinguishing which mechanisms are active is necessary to determine how they should be addressed. We study this on Minesweeper, one of the few node-classification benchmarks requiring deep GNNs for high performance. We derive a simple mean-field iterative scheme that outperforms GNNs trained from scratch, establishes what is achievable, and highlights low-dimensional communication and recurrence across depth as useful inductive biases for generalization. Explicitly imposing these biases can improve deeper models, but can make training unstable and is motivated by task knowledge. Combining sufficient width with weight decay further allows an unrestricted GCN to match the gain at moderate depths, with weight decay associated with lower-rank message maps. Yet as depth increases, non-regularized models generalize poorly, while strongly regularized ones may fit poorly or train unstably. Improved performance can accompany either increases or decreases in hidden rank and Dirichlet energy, while last-layer measurements need not characterize the whole network. The limits of deep GNNs must instead be understood through the interaction of optimization, regularization, and solution selection."
+  selected: true
+  abstract: "What enables graph neural networks (GNNs) to benefit from depth? When deep solutions exist, why does the optimization process not reliably find them? We study these questions in Minesweeper, one of the few node-classification benchmarks on which GNNs need depth to perform well. First, we derive and analyze an iterative mean-field update for node label probabilities that achieves 99.9% test ROC-AUC. This explicit solution makes Minesweeper a testbed for studying the gap between expressivity and learnability. Second, we explore how the update’s low-dimensional communication and recurrence structure serve as useful inductive biases for generalization. GCNs with tied weights and rank-one message maps reach well-generalizing solutions at every tested depth, even without weight decay. In wide, unrestricted GCNs, we observe that weight decay naturally favors lower-rank message maps on both Minesweeper and City-Networks. These models generalize better when they learn to communicate through narrower channels, though stronger decay can also hinder training at greater depths. Third, these results provide counterexamples to common interpretations of benchmark depth and over-smoothing: useful GNN depth can exceed necessary propagation radius, better-performing GCNs can exhibit either higher or lower hidden rank and Dirichlet energy, and last-layer measurements can hide variation across depth."
 
 - title: "Prune to Protect: Faster Training and Enhanced Privacy by Dynamic Data Pruning"
   author_array: [Chinmay Joshi, Advait Gadhikar, Celia Rubio-Madrigal, Aneet Kumar Dutta, Mridula Singh, Rebekka Burkholz]

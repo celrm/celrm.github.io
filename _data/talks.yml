@@ -1,9 +1,17 @@
 list:
-- title: "Regularization shapes the limits of deep GNNs [[6](/research#bib-regularization-gnns)]"
+- title: "Mechanisms of Depth: Regularization and Low-Rank Communication in Deep GNNs [[6](/research#bib-regularization-gnns)]"
   events: 
+  - place: "ICLR'27 in San Francisco, USA."
+    date: 26.04.27
+    type: poster
   - place: "4th Workshop on Unifying Representations in Neural Models (UniReps) in Paris, France."
     date: 13.12.26
     type: poster
+    event_name: unireps26
+  - place: "3rd Workshop on Epistemic Intelligence in Machine Learning ([EIML](https://eiml.cc/)) in Saarbrücken, Germany."
+    date: 02.12.26
+    type: poster
+    event_name: eiml26
 - title: "When do simple models win? Lessons from graph and tabular ML [[3](/research#bib-fixed-aggregation-features), [5](/research#when-shift-happens)]"
   events: 
   - place: "[AI Security Afternoon](https://www.linkedin.com/posts/ai-safety-saarland_we-are-hosting-the-first-ai-security-afternoon-activity-7472395960749494272-8iD_) in Saarbrücken, Germany."
